@@ -19,10 +19,12 @@ I'm thinking we have about 4 levels for every 9 upgrades, so that you can either
 - Faster move speed
 - Jump higher
 - Firing rate improvements
+- Dash
 - *SPECIAL BOOK:* Throw three books at once
 
 #### Magic
 
 - Book effects last longer
 - TELEPORT???!?!
+- Invisible
 - *SPECIAL BOOK:* Explosions!
