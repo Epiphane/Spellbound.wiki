@@ -10,6 +10,7 @@ I'm thinking we have about 4 levels for every 9 upgrades, so that you can either
 
 #### Power
 
+- Something making you 'Heavy' (land on enemies harder, cause knockback when you land)
 - More powerful books
 - *SPECIAL BOOK:* Explosions!
 
