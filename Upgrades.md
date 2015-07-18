@@ -11,7 +11,6 @@ I'm thinking we have about 4 levels for every 9 upgrades, so that you can either
 #### Power
 
 - More powerful books
-- 
 - *SPECIAL BOOK:* Explosions!
 
 #### Agility
